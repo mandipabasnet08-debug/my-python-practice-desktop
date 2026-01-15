@@ -1,3 +1,3 @@
 # My Python Practice
 
-This repository is for practicing Python throughout the course.
+ This repository is used for Python practice and assignments.
